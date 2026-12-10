@@ -2,8 +2,6 @@
 
 dependencies {
     api platform(project(":eventuate-platform-dependencies-spring"))
-
-//  Needs upgrade:
-//    api platform(project(":eventuate-platform-dependencies-quarkus"))
+    api platform(project(":eventuate-platform-dependencies-quarkus"))
 
 }
